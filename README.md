@@ -75,3 +75,4 @@ python -m venv venv
 .\venv\Scripts\Activate.ps1
 pip install --upgrade pip setuptools wheel
 pip install -r requirements.txt
+"# Plagiarism-Detecor---Project" 
